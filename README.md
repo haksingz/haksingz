@@ -1,4 +1,10 @@
 ## Hi there 👋
+🔭 I’m currently working on:
+   - Intelligent Document Processing
+   - Accounts Payable Automation
+   - Paired Kidney Matching Algorithms
+   
+📫 You can reach me at haksing@islandbridge.io
 
 <!--
 **haksingz/haksingz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
